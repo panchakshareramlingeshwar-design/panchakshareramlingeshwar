@@ -3,7 +3,7 @@
 ---
 
 ## 👀 Profile Visitors:
-![Visitor Count](https://komarev.com/ghpvc/?username=Ramlingeshwar panchakshareg&color=blue&style=for-the-badge)
+![Visitor Count](https://komarev.com/ghpvc/?username=Ramlingeshwarpanchakshareg&color=blue&style=for-the-badge)
 
 ---
 
